@@ -1,0 +1,27 @@
+{
+  "milestone": "Text_Milestone_01",
+  "model_type": "TF-IDF + LogisticRegression",
+  "dataset": "dair-ai/emotion",
+  "random_seed": 42,
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "min_df": 2,
+    "sublinear_tf": true,
+    "lowercase": true
+  },
+  "logistic_regression_params": {
+    "C": 5.0,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "nfkc": true,
+    "strip_control_chars": true,
+    "strip_urls": true
+  }
+}

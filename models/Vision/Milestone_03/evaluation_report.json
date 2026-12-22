@@ -1,0 +1,164 @@
+{
+  "evaluated_at_utc": "2026-12-20T15:18:33.787918+00:00",
+  "selected_model": "mobilenetv2",
+  "selected_metrics": {
+    "accuracy": 0.588464753413207,
+    "macro_precision": 0.5699550854139475,
+    "macro_recall": 0.5730885350314764,
+    "macro_f1": 0.5643529420921655,
+    "weighted_f1": 0.5754786201351452
+  },
+  "classification_report": {
+    "angry": {
+      "precision": 0.5213675213675214,
+      "recall": 0.4969450101832994,
+      "f1-score": 0.5088633993743483,
+      "support": 491.0
+    },
+    "disgust": {
+      "precision": 0.5483870967741935,
+      "recall": 0.6181818181818182,
+      "f1-score": 0.5811965811965812,
+      "support": 55.0
+    },
+    "fear": {
+      "precision": 0.5518394648829431,
+      "recall": 0.3125,
+      "f1-score": 0.39903264812575573,
+      "support": 528.0
+    },
+    "happy": {
+      "precision": 0.7054986020503262,
+      "recall": 0.8612059158134243,
+      "f1-score": 0.7756147540983607,
+      "support": 879.0
+    },
+    "sad": {
+      "precision": 0.45579567779960706,
+      "recall": 0.39057239057239057,
+      "f1-score": 0.42067089755213055,
+      "support": 594.0
+    },
+    "surprise": {
+      "precision": 0.7027649769585254,
+      "recall": 0.7331730769230769,
+      "f1-score": 0.7176470588235294,
+      "support": 416.0
+    },
+    "neutral": {
+      "precision": 0.5040322580645161,
+      "recall": 0.5990415335463258,
+      "f1-score": 0.5474452554744526,
+      "support": 626.0
+    },
+    "accuracy": 0.588464753413207,
+    "macro avg": {
+      "precision": 0.5699550854139475,
+      "recall": 0.5730885350314764,
+      "f1-score": 0.5643529420921655,
+      "support": 3589.0
+    },
+    "weighted avg": {
+      "precision": 0.5785105345641026,
+      "recall": 0.588464753413207,
+      "f1-score": 0.5754786201351452,
+      "support": 3589.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      244,
+      7,
+      28,
+      52,
+      70,
+      21,
+      69
+    ],
+    [
+      7,
+      34,
+      0,
+      5,
+      4,
+      2,
+      3
+    ],
+    [
+      72,
+      8,
+      165,
+      33,
+      90,
+      69,
+      91
+    ],
+    [
+      29,
+      3,
+      7,
+      757,
+      28,
+      17,
+      38
+    ],
+    [
+      67,
+      3,
+      45,
+      99,
+      232,
+      12,
+      136
+    ],
+    [
+      16,
+      2,
+      23,
+      33,
+      5,
+      305,
+      32
+    ],
+    [
+      33,
+      5,
+      31,
+      94,
+      80,
+      8,
+      375
+    ]
+  ],
+  "labels_order": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "model_comparison": [
+    {
+      "Model": "Custom CNN (48x48 Grayscale)",
+      "Accuracy": 0.3672,
+      "Macro Precision": 0.3324,
+      "Macro Recall": 0.3108,
+      "Macro F1": 0.2648,
+      "Weighted F1": 0.3007,
+      "Parameters": 157223,
+      "Size (MB)": 1.91
+    },
+    {
+      "Model": "MobileNetV2 (96x96 RGB)",
+      "Accuracy": 0.5885,
+      "Macro Precision": 0.57,
+      "Macro Recall": 0.5731,
+      "Macro F1": 0.5644,
+      "Weighted F1": 0.5755,
+      "Parameters": 2266951,
+      "Size (MB)": 20.95
+    }
+  ]
+}

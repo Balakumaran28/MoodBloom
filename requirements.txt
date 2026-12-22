@@ -1,0 +1,23 @@
+# MoodBloom Runtime & ML Dependencies (Python 3.10 - 3.13, CPU-compatible)
+
+# Web Backend & API
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+
+# Machine Learning & Numerical Computing
+numpy>=1.26.0,<3.0.0
+pandas>=2.1.0,<3.0.0
+scikit-learn>=1.6.0,<2.0.0
+joblib>=1.4.0,<2.0.0
+tensorflow>=2.18.0,<3.0.0
+
+# Computer Vision & Background Monitoring
+opencv-python>=4.9.0,<5.0.0
+pillow>=10.0.0,<12.0.0
+pynput>=1.7.6,<2.0.0
+
+# Testing & Optional Evaluation
+pytest>=8.0.0,<10.0.0
+httpx>=0.27.0,<1.0.0
+datasets>=2.18.0,<6.0.0

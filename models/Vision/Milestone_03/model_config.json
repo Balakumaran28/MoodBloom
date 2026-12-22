@@ -1,0 +1,13 @@
+{
+  "milestone": "Vision_Milestone_03",
+  "selected_model": "mobilenetv2",
+  "dataset": "AutumnQiu/fer2013",
+  "preprocessing_mode": "mobilenetv2_rgb_96",
+  "input_size": [
+    96,
+    96
+  ],
+  "input_channels": 3,
+  "num_classes": 7,
+  "random_seed": 42
+}

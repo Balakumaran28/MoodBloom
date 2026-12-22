@@ -1,0 +1,20 @@
+{
+  "milestone": "Text_Milestone_02",
+  "model_type": "BiLSTM (Keras Sequential)",
+  "dataset": "dair-ai/emotion",
+  "random_seed": 42,
+  "max_vocab_size": 15000,
+  "actual_vocab_size": 15000,
+  "oov_token": "<OOV>",
+  "max_seq_len": 52,
+  "padding": "post",
+  "truncating": "post",
+  "embedding_dim": 64,
+  "lstm_units": 64,
+  "dropout_main": 0.4,
+  "dropout_dense": 0.3,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "max_epochs": 15,
+  "epochs_trained": 7
+}

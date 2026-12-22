@@ -1,0 +1,9 @@
+{
+  "python": "3.13.18",
+  "tensorflow": "2.21.0",
+  "scikit_learn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "datasets": "5.0.1",
+  "gpu_available": false
+}
